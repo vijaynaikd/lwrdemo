@@ -1,0 +1,11 @@
+<template>
+    <div class="container">
+        <template for:each={students} for:item="student">
+            <div key={student.id} class="card">
+                <img src={student.image} alt="profile" class="avatar"/>
+                <h2>{student.name}</h2>
+                <p>{student.course}</p>
+            </div>
+        </template>
+    </div>
+</template>

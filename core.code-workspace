@@ -1,0 +1,19 @@
+{
+  "folders": [
+    {
+      "path": "/Users/vijaynaik/Documents/IntuitorX/MarlabsDemo"
+    }
+  ],
+  "settings": {
+    "eslint.workingDirectories": [
+      "/Users/vijaynaik/Documents/IntuitorX/MarlabsDemo"
+    ],
+    "eslint.validate": [
+      "javascript",
+      "typescript"
+    ],
+    "eslint.options": {
+      "overrideConfigFile": "/Users/vijaynaik/Documents/IntuitorX/MarlabsDemo/.eslintrc.json"
+    }
+  }
+}

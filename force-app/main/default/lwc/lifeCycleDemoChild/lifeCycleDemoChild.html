@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="Child Component">
+        <div class="slds-m-around_medium">
+            <p>Child Component</p>
+        </div>
+
+        <lightning-input label="Input Field" value={inputValue} onchange={handleInputChange}></lightning-input>
+        <div>
+            Current Value: {inputValue}
+        </div>
+    </lightning-card>
+</template>

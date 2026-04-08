@@ -1,0 +1,10 @@
+<template>
+    <lightning-card title="Child Component 2">
+        <div class="slds-m-around_medium">
+            <lightning-button onclick={fireEvent1} label="Bubbles: false, Composed: false"></lightning-button>
+            <lightning-button onclick={fireEvent2} label="Bubbles: true, Composed: false"></lightning-button>
+            <lightning-button onclick={fireEvent3} label="Bubbles: false, Composed: true"></lightning-button>
+            <lightning-button onclick={fireEvent4} label="Bubbles: true, Composed: true"></lightning-button>
+        </div>
+    </lightning-card>
+</template>

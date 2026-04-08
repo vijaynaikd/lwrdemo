@@ -1,0 +1,29 @@
+<template>
+
+    <div class={layoutClass}>
+
+        <!-- overlay -->
+        <template if:true={isOpen}>
+            <div class="overlay" onclick={toggleMenu}></div>
+        </template>
+
+        <aside class={sidebarClass}>
+            <c-sidebar-nav onclosemenu={toggleMenu}></c-sidebar-nav>
+        </aside>
+
+        <div class="main">
+
+            <header class="header">
+                <button onclick={toggleMenu}>☰</button>
+                <h2>E-Commerce</h2>
+            </header>
+
+            <main class="content">
+                <slot></slot>
+            </main>
+
+        </div>
+
+    </div>
+
+</template>

@@ -1,0 +1,59 @@
+<template>
+    <template for:each={students} for:item="student">
+        
+        <c-slots-child key={student.id}>
+
+            <!-- HEADER SLOT -->
+            <span slot="header">
+                <p>{student.id}</p>
+                <p>{student.name}</p>
+            </span>
+
+            <!-- DEFAULT SLOT -->
+            <p>Course: {student.course}</p>
+
+            <!-- FOOTER SLOT -->
+            <span slot="footer">
+                <lightning-button label="Enroll" variant="brand"></lightning-button>
+            </span>
+
+            <span slot="abc">
+                <lightning-button label="Enroll" variant="brand"></lightning-button>
+            </span>
+
+        </c-slots-child>
+    </template>
+
+    <c-slots-child>
+        <span slot="header">Job Opening</span>
+    
+        <p>Role: Software Engineer</p>
+        <p>Location: Bangalore</p>
+    
+        <span slot="footer">
+            <lightning-button label="Apply" variant="brand"></lightning-button>
+            <lightning-button label="Save" variant="neutral"></lightning-button>
+        </span>
+
+        <span slot="abc">
+            <p>This is ABC</p>
+        </span>
+    </c-slots-child>
+
+    <c-slots-child>
+        <span slot="header">
+            <lightning-button label="Apply" variant="brand"></lightning-button>
+            <lightning-button label="Save" variant="neutral"></lightning-button>
+        </span>
+    
+        <p>Role: Software Engineer</p>
+        <p>Location: Bangalore</p>
+    
+        <span slot="footer">
+            Some text
+        </span>
+        <span slot="abc">
+            <p>This is ABC</p>
+        </span>
+    </c-slots-child>
+</template>

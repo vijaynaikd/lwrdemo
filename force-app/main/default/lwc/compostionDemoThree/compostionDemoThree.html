@@ -1,0 +1,13 @@
+<template>
+    <!-- Student Cards -->
+    <template for:each={students} for:item="student">
+        <c-composition-demo-one
+            key={student.id}
+            name={student.name}
+            course={student.course}>
+        </c-composition-demo-one>
+    </template>
+
+    <!-- Job Card -->
+    <c-composition-demo-two></c-composition-demo-two>
+</template>

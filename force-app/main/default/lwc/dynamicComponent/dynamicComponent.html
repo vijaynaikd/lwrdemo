@@ -1,0 +1,25 @@
+<template>
+    <lightning-card title="Dynamic Profile Viewer">
+        
+        <!-- Selector -->
+        <lightning-combobox
+            label="Select Type"
+            options={options}
+            onchange={handleChange}>
+        </lightning-combobox>
+
+        <!-- Dynamic Component -->
+        <div class="container">
+            <lwc:component
+                lwc:is={selectedComponent}
+                key={selectedComponent}
+                name={name}
+                course={course}
+                role={role}
+                title={title}
+                duration={duration}>
+            </lwc:component>
+        </div>
+
+    </lightning-card>
+</template>

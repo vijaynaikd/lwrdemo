@@ -1,0 +1,33 @@
+<template>
+    <lightning-card title="My First LWC">
+        <div class="slds-p-around_medium">
+            <lightning-input 
+              type="text"
+              value={message}
+              onchange={handleChange}
+              placeholder="Enter some text"
+              label="Enter some text"
+            ></lightning-input>
+            <p>{message}</p>
+
+            <lightning-button label="Increment Count" onclick={handleClick}></lightning-button>
+            <div class="counter">{count}</div>
+        </div>
+    </lightning-card>
+
+    <template for:each={tasks} for:item="task">
+        <p key={task}>{task}</p>
+    </template>
+
+    <lightning-button label="Add Task" onclick={addTask}></lightning-button>
+
+    <lightning-input 
+                type="text" 
+                label="Enter Credit Card Number" 
+                value={creditCardInput}
+                onchange={handleInputChange}>
+            </lightning-input>
+
+
+    <c-child-comp count-child={count} credit-card-number={creditCardInput}></c-child-comp>
+</template>

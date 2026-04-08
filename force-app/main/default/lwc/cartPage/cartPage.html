@@ -1,0 +1,37 @@
+<template>
+    <c-app-layout>
+
+    <h2 class="title">Cart</h2>
+
+    <div class="chart-container">
+        <canvas class="chart" lwc:dom="manual"></canvas>
+    </div>
+
+    <template if:true={cart}>
+    <template for:each={cart} for:item="item">
+
+    <div key={item.Id} class="cart-row">
+        <div class="name">
+            {item.Product__r.Name}
+        </div>
+
+        <div class="qty">
+            <button data-id={item.Id} onclick={decrease}>-</button>
+            <span>{item.Quantity__c}</span>
+            <button data-id={item.Id} onclick={increase}>+</button>
+        </div>
+
+        <div class="price">
+            ₹ {item.Product__r.Price__c}
+        </div>
+    </div>
+
+    </template>
+    </template>
+
+    <button class="order-btn" onclick={placeOrder}>
+        Place Order
+    </button>
+
+    </c-app-layout>
+</template>

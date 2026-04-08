@@ -1,0 +1,20 @@
+<template>
+    <div class="container">
+
+        <!-- Sidebar -->
+        <div class="navbar">
+            <slot name="navbar"></slot>
+        </div>
+
+
+        <!-- Page Content -->
+        <div class="content">
+            <slot></slot>
+        </div>
+
+    </div>
+    <!-- Footer -->
+    <footer class="footer">
+        <p>This is footer</p>
+    </footer>
+</template>

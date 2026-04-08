@@ -1,0 +1,30 @@
+<template>
+    <div class={sidebarClass}>
+
+        <div class="top">
+            <div class="logo" if:true={expanded}>IntuitorX</div>
+
+            <button class="toggle" onclick={toggle}>
+                ☰
+            </button>
+        </div>
+
+        <nav>
+            <a onclick={goOverview}>
+                <span class="icon">📊</span>
+                <span if:true={expanded}>Overview</span>
+            </a>
+
+            <a onclick={goCourses}>
+                <span class="icon">📚</span>
+                <span if:true={expanded}>Courses</span>
+            </a>
+
+            <a onclick={goProgress}>
+                <span class="icon">📈</span>
+                <span if:true={expanded}>Progress</span>
+            </a>
+        </nav>
+
+    </div>
+</template>

@@ -1,0 +1,25 @@
+<template>
+    <lightning-card title="Account Search">
+        <div class="slds-p-horizontal_medium">
+            <lightning-input 
+                label="Search by Account Name" 
+                value={searchKey} 
+                onchange={handleSearchKeyChange}>
+            </lightning-input>
+
+            <template if:true={accounts.data}>
+                <ul class="slds-m-top_medium">
+                    <template for:each={accounts.data} for:item="account">
+                        <li key={account.Id}>
+                            <strong>{account.Name}</strong> — {account.Type}, {account.Phone}
+                        </li>
+                    </template>
+                </ul>
+            </template>
+
+            <template if:true={accounts.error}>
+                <p class="slds-text-color_error">Error: {error}</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,19 @@
+<template>
+    <lightning-card title="Child Component">
+        <div class="slds-m-around_medium">
+            <h1>Counter Value</h1>
+            <p class="counter">{counter}</p>
+        </div>
+
+        <lightning-input
+            label="Initial Counter Value"
+            value={initialCounterValue}
+            onchange={handleInitialValueChange}>
+        </lightning-input>
+        <lightning-button label="Set Intial Counter Value" onclick={setInitialValue}></lightning-button>
+
+        <lightning-button label="Increment Parent Counter" onclick={handleClick}></lightning-button>
+
+
+    </lightning-card>
+</template>

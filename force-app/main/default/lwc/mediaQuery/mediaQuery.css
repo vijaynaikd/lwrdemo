@@ -1,0 +1,41 @@
+/* Container Layout */
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Card Styling */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Image */
+.avatar {
+    width: 100px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+/* 📱 Mobile View */
+@media only screen and (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr; /* stack */
+    }
+
+    .card {
+        background-color: #e2f0c2;
+        font-size: 20px;
+        color: red;
+    }
+}

@@ -1,0 +1,11 @@
+.nav{
+    display:flex;
+    flex-direction:column;
+    padding:20px;
+}
+
+a{
+    color:white;
+    text-decoration:none;
+    padding:12px 0;
+}

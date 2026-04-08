@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Publisher">
+        <div class="slds-p-around_medium">
+            <lightning-input 
+                label="Enter Name" 
+                value={name} 
+                onchange={handleChange}>
+            </lightning-input>
+
+            <lightning-button 
+                label="Send" 
+                onclick={sendMessage}
+                class="slds-m-top_small">
+            </lightning-button>
+        </div>
+    </lightning-card>
+</template>

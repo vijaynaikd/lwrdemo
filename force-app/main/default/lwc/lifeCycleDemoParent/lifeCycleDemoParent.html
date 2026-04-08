@@ -1,0 +1,11 @@
+<template>
+    <lightning-card title="Parent Component">
+        <div class="slds-m-around_medium">
+            <p>Parent Component</p>
+        </div>
+    </lightning-card>
+    <lightning-input type="checkbox" label="Show Child Component" checked={isChildVisible} onchange={handleCheckboxChange}></lightning-input>
+    <template if:true={isChildVisible}>
+        <c-life-cycle-demo-child></c-life-cycle-demo-child>
+    </template>
+</template>

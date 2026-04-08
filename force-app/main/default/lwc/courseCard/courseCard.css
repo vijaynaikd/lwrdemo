@@ -1,0 +1,10 @@
+.container {
+    margin-top: 20px;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 10px;
+    background: #bdd3f5;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}

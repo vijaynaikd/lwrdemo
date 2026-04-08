@@ -1,0 +1,26 @@
+<template>
+
+    <div class="card">
+
+        <div class="image-wrapper">
+            <img src={imageUrl}/>
+        </div>
+
+        <div class="content">
+            <h3>{product.Name}</h3>
+            <p>₹ {product.Price__c}</p>
+
+            <button class="add-btn" onclick={addToCart}>
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+    <template if:true={showToast}>
+        <div class="toast">
+            Added to cart
+        </div>
+    </template>
+
+</template>

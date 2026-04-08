@@ -1,0 +1,153 @@
+<template>
+    <section class="lead-form">
+        <div class="lead-form__card">
+            <header class="lead-form__header">
+                <h1 class="lead-form__title">Get in touch</h1>
+                <p class="lead-form__subtitle">
+                    Share a few details and we’ll contact you shortly.
+                </p>
+            </header>
+
+            <template if:true={hasError}>
+                <div class="lead-form__alert lead-form__alert_error">
+                    <p>{errorMessage}</p>
+                </div>
+            </template>
+
+            <template if:true={hasSuccess}>
+                <div class="lead-form__alert lead-form__alert_success">
+                    <p>Thanks for your interest! We have received your details.</p>
+                </div>
+            </template>
+
+            <form class="lead-form__body" onsubmit={handleSubmit} novalidate>
+                <div class="lead-form__row">
+                    <div class="lead-form__field">
+                        <label for="firstName">First Name<span class="lead-form__required">*</span></label>
+                        <input
+                            id="firstName"
+                            type="text"
+                            name="firstName"
+                            class="lead-form__input"
+                            value={form.firstName}
+                            oninput={handleInput}
+                            required
+                        />
+                        <template if:true={errors.firstName}>
+                            <span class="lead-form__error">{errors.firstName}</span>
+                        </template>
+                    </div>
+
+                    <div class="lead-form__field">
+                        <label for="lastName">Last Name<span class="lead-form__required">*</span></label>
+                        <input
+                            id="lastName"
+                            type="text"
+                            name="lastName"
+                            class="lead-form__input"
+                            value={form.lastName}
+                            oninput={handleInput}
+                            required
+                        />
+                        <template if:true={errors.lastName}>
+                            <span class="lead-form__error">{errors.lastName}</span>
+                        </template>
+                    </div>
+                </div>
+
+                <div class="lead-form__row">
+                    <div class="lead-form__field">
+                        <label for="email">Email<span class="lead-form__required">*</span></label>
+                        <input
+                            id="email"
+                            type="email"
+                            name="email"
+                            class="lead-form__input"
+                            value={form.email}
+                            oninput={handleInput}
+                            required
+                        />
+                        <template if:true={errors.email}>
+                            <span class="lead-form__error">{errors.email}</span>
+                        </template>
+                    </div>
+
+                    <div class="lead-form__field">
+                        <label for="phone">Phone</label>
+                        <input
+                            id="phone"
+                            type="tel"
+                            name="phone"
+                            class="lead-form__input"
+                            value={form.phone}
+                            oninput={handleInput}
+                        />
+                    </div>
+                </div>
+
+                <div class="lead-form__row">
+                    <div class="lead-form__field">
+                        <label for="company">Company</label>
+                        <input
+                            id="company"
+                            type="text"
+                            name="company"
+                            class="lead-form__input"
+                            value={form.company}
+                            oninput={handleInput}
+                        />
+                    </div>
+
+                    <div class="lead-form__field">
+                        <label for="interest">What are you interested in?</label>
+                        <select
+                            id="interest"
+                            name="interest"
+                            class="lead-form__input lead-form__select"
+                            value={form.interest}
+                            onchange={handleInput}
+                        >
+                            <option value="">Select an option</option>
+                            <option value="demo">Product Demo</option>
+                            <option value="pricing">Pricing Information</option>
+                            <option value="partnership">Partnership</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="lead-form__row lead-form__row_full">
+                    <div class="lead-form__field">
+                        <label for="message">How can we help?</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            class="lead-form__input lead-form__textarea"
+                            value={form.message}
+                            oninput={handleInput}
+                            rows="4"
+                        ></textarea>
+                    </div>
+                </div>
+
+                <footer class="lead-form__footer">
+                    <button
+                        type="submit"
+                        class="lead-form__button"
+                        disabled={isSubmitting}
+                    >
+                        <template if:true={isSubmitting}>
+                            Submitting...
+                        </template>
+                        <template if:false={isSubmitting}>
+                            Submit
+                        </template>
+                    </button>
+                    <p class="lead-form__note">
+                        By submitting, you agree to be contacted about our products and services.
+                    </p>
+                </footer>
+            </form>
+        </div>
+    </section>
+</template>

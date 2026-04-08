@@ -1,0 +1,32 @@
+<template>
+    <template for:each={students} for:item="student">
+        
+        <c-demo-two key={student.id}>
+
+            <!-- HEADER SLOT -->
+            <span slot="header">
+                {student.name}
+            </span>
+
+            <!-- DEFAULT SLOT -->
+            <p>Course: {student.course}</p>
+
+            <!-- FOOTER SLOT -->
+            <span slot="footer">
+                Enrolled Student
+            </span>
+
+        </c-demo-two>
+    </template>
+    <c-demo-two>
+        <span slot="header">Job Opening</span>
+    
+        <p>Role: Software Engineer</p>
+        <p>Location: Bangalore</p>
+    
+        <span slot="footer">
+            <lightning-button label="Apply" variant="brand"></lightning-button>
+            <lightning-button label="Save" variant="neutral"></lightning-button>
+        </span>
+    </c-demo-two>
+</template>
